@@ -1,0 +1,90 @@
+/* ==========================================================================
+   1. RESET MARGIN, PADDING VÀ BOX SIZING
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   2. TỐI ƯU CÀI ĐẶT CHO BODY VÀ HTML
+   ========================================================================== */
+html {
+  /* Cuộn trang mượt mà khi bấm chuyển section */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Đảm bảo chiều cao chiếm tối thiểu full màn hình */
+  min-height: 100vh;
+  /* Giúp font chữ mượt hơn trên macOS/iOS */
+  -webkit-font-smoothing: antialiased;
+  /* Đặt khoảng cách dòng chuẩn cho văn bản */
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   3. TỐI ƯU HÌNH ẢNH VÀ MEDIA
+   ========================================================================== */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ==========================================================================
+   4. TỐI ƯU FORM VÀ DỮ LIỆU ĐẦU VÀO
+   ========================================================================== */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* Bỏ viền đen viền xanh mặc định khi bấm vào ô input/button */
+button,
+input,
+textarea {
+  border: none;
+  outline: none;
+}
+
+button {
+  background: none;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   5. BỎ ĐỊNH DẠNG MẶC ĐỊNH CỦA DANH SÁCH VÀ LIÊN KẾT
+   ========================================================================== */
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ==========================================================================
+   6. TỰ ĐỘNG XUỐNG DÒNG CHO VĂN BẢN DÀI
+   ========================================================================== */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}

@@ -1,0 +1,10 @@
+:root{
+    --color-one: #103178;
+    --color-two: #FFC800;
+    --color-text: #4C5A77;
+    --font: 'Inria Serif', serif;
+}
+
+body{
+    font-family: var(--font);
+}
